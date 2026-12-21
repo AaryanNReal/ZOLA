@@ -1,2 +1,7 @@
 ronak = Good
+
 ronak dayum 
+
+if ronak == "nive":
+print "ronak noob"
+
